@@ -1,0 +1,14 @@
+{
+  "strategy_a": {
+    "em": 0.5,
+    "f1": 0.5983333333333334,
+    "n": 20
+  },
+  "strategy_b": {
+    "em": 0.05,
+    "f1": 0.18907407407407406,
+    "n": 20
+  },
+  "qa_model": "distilbert-base-cased-distilled-squad",
+  "summarizer_model": "sshleifer/distilbart-cnn-6-6"
+}

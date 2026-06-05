@@ -1,0 +1,21 @@
+qid,question,strategy_a_pred,strategy_b_pred,gold_answer,strategy_a_em,strategy_a_f1,strategy_b_em,strategy_b_f1
+Q01,Which radio station used cell phone reporters to cover the 2006 Senegal elections?,Radio Sud,CNN,Radio Sud,1,1.0,0,0.0
+Q02,Why are cell phones considered more influential than the internet in many African countries?,lack of some other technologies,lack of some other technologies,only a tiny percentage of African populations have access to internet,0,0.1333,0,0.1333
+Q03,What technique did Bob LaGamma describe for spreading local vote counts and irregularities?,parallel reporting,cell phones,parallel reporting,1,1.0,0,0.0
+Q04,How long was Twitter offline during the incident described in the article?,a few years ago,enormous number of users,90 minutes,0,0.0,0,0.0
+Q05,Why does the article argue organizations should not rely only on Twitter for communication?,because they made it look so easy,services built on top of that network have done a great job in enabling communications,Some needs are too important to put in the hands of any single company,0,0.0,0,0.1481
+Q06,How many people downloaded the Wall Street Journal iPhone app in its first three weeks?,"360,000",Rupert Murdoch expects News Corp. Web sites to start charging users,"360,000",1,1.0,0,0.0
+Q07,How many newspapers in the U.S. shut down since January 2008?,At least 120,U.S. newspaper industry in a state of crisis,120,0,0.5,0,0.0
+Q08,What did Joshua Benton say news organizations must find a balance between?,advertising and subscription revenues,advertising revenues and falling circulations,advertising and subscription revenues,1,1.0,0,0.6667
+Q09,What percentage of Google's 2008 revenue came from text ads?,97,billions,97 percent,0,0.6667,0,0.0
+Q10,What search engine did Microsoft unveil to compete with Google?,Bing,operating system,Bing,1,1.0,0,0.0
+Q11,What does Google ultimately want users to do across the web?,search and travel around the web,severely wound one another,search and travel around the web,1,1.0,0,0.0
+Q12,How many account hijacking cases had been reported to the Internet Crime Complaint Center since 2006?,"72,000","3,200","nearly 3,200",0,0.0,0,0.6667
+Q13,What was the registration fee for Defcon compared to Black Hat?,"$2,095",ATM,$120,0,0.0,0,0.0
+Q14,What free open-source application did Kenyan health officials use during the 2007 polio outbreak?,EpiSurveyor,EpiSurveyor,EpiSurveyor,1,1.0,1,1.0
+Q15,What percentage of vaccine stockpiles in remote Zambian areas were found to be missing?,60 percent,Kenya proved it in 2007,60 percent,1,1.0,0,0.0
+Q16,Why is delayed outbreak information dangerous during a measles epidemic?,vaccine supplies were low,Cell phone technology,lives would have been lost,0,0.0,0,0.0
+Q17,How many elements of a song does Hit Song Science analyze to predict chart success?,one to ten,60,more than 60,0,0.0,0,0.5
+Q18,How many Iraqis had fled their homes at the time of Angelina Jolie's visit?,4.2 million,4.2 million,More than 4.2 million,0,0.6667,0,0.6667
+Q19,How much did the News of the World pay Gordon Taylor to settle his phone hacking lawsuit?,"more than £400,000",UK tabloid illegally hacked the phones of public figures,"more than £400,000",1,1.0,0,0.0
+Q20,What concern did the Federal Trade Commission have about online advertising opt-outs?,"simpler, more transparent options are needed","predatory, abusive and bullying behavior","simpler, more transparent options are needed",1,1.0,0,0.0
