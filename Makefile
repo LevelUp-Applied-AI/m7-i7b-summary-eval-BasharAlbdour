@@ -1,7 +1,7 @@
 .PHONY: summarize smoke clean
 
 summarize:           ## Summarize all 120 evaluated tech news articles; write predictions + metrics
-	python3 summarize.py
+	python summarize.py
 
 smoke:               ## CI target: summarize 3 articles via fixture; verifies pipeline runs
 	ARTICLES_PATH=data/tiny_articles_smoke.csv \

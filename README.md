@@ -44,6 +44,22 @@ Open a Pull Request from your working branch into `main`. The autograder runs `m
 
 ---
 
+## Model & Corpus
+
+The summarization pipeline uses `sshleifer/distilbart-cnn-6-6`, a distilled version of
+BART fine-tuned on the CNN/DailyMail summarization dataset. It is a sequence-to-sequence
+encoder-decoder model that generates abstractive summaries. The model is loaded from
+Hugging Face Hub at runtime — no model file is stored in this repo.
+
+The evaluation corpus consists of 120 tech and entertainment news articles drawn from
+`data/tech_news_articles.csv`, paired with editor-authored reference summaries from
+`data/tech_news_summaries_reference.csv` (sourced from the CNN/DailyMail dataset via
+glnmario/news-qa-summarization). To re-run the full evaluation:
+
+```bash
+make summarize
+```
+
 ## License
 
 This repository is provided for educational use only. See [LICENSE](LICENSE) for terms.
